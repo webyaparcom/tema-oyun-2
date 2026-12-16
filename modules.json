@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1897,7 +1897,7 @@
           "ru": "Sekizbit: мастерская по созданию игр пиксель за пикселем"
         },
         "metin": {
-          "tr": "Bulmaca, keşif ve platform oyunlarını piksel sanatla tasarlıyor, sesini kendi odamızda kaydediyoruz. Pencere oyun listemizi yüklüyor; aşağıda her oyunun karesi var. Sekizbit kurgusal bir demo oyun atölyesidir; oyun adları, rakamlar ve kişiler örnektir, görseller temsilîdir.",
+          "tr": "Bulmaca, keşif ve platform oyunlarını piksel sanatla tasarlıyor, sesini kendi odamızda kaydediyoruz. Pencere oyun listemizi yüklüyor; aşağıda her oyunun karesi var.",
           "en": "We design puzzle, exploration and platform games in pixel art and record their sound in our own room. The window is loading our game list; each game’s frame is just below. Sekizbit is a fictional demo game workshop; game titles, figures and people are samples and images are representative.",
           "ar": "نصمّم ألعاب الألغاز والاستكشاف والمنصّات بفن البكسل ونسجّل أصواتها في غرفتنا. النافذة تحمّل قائمة ألعابنا، وتجد صورة كل لعبة في الأسفل. سكيزبيت ورشة ألعاب تجريبية افتراضية؛ أسماء الألعاب والأرقام والأشخاص أمثلة والصور تمثيلية.",
           "de": "Wir gestalten Rätsel-, Entdecker- und Plattformspiele in Pixelkunst und nehmen den Ton in unserem eigenen Raum auf. Das Fenster lädt unsere Spieleliste; unten ist für jedes Spiel ein Bild. Sekizbit ist ein fiktives Demo-Spielestudio; Spielnamen, Zahlen und Personen sind Beispiele, die Bilder sind symbolisch.",
@@ -2099,7 +2099,7 @@
           "ru": "Рекорды мастерской"
         },
         "metin": {
-          "tr": "Kurgusal demo değerleri; «Sırala» ile listeyi ters çevirin.",
+          "tr": "; «Sırala» ile listeyi ters çevirin.",
           "en": "Fictional demo figures; use «Sort» to flip the list.",
           "ar": "قيم تجريبية افتراضية؛ استخدم «رتّب» لعكس القائمة.",
           "de": "Fiktive Demo-Werte; nutzen Sie «Sortieren», um die Liste umzukehren.",
@@ -2132,7 +2132,7 @@
           "ru": "Рекорды мастерской"
         },
         "description": {
-          "tr": "Kurgusal demo değerleri.",
+          "tr": ".",
           "en": "Fictional demo figures.",
           "ar": "قيم تجريبية افتراضية.",
           "de": "Fiktive Demo-Werte.",
@@ -2728,7 +2728,7 @@
             "ru": "Игры на этом сайте настоящие?"
           },
           "cevap": {
-            "tr": "Sekizbit kurgusal bir demo oyun atölyesidir; oyun adları, rakamlar ve kişiler örnektir, görseller temsilîdir.",
+            "tr": "",
             "en": "Sekizbit is a fictional demo game workshop; game titles, figures and people are samples and images are representative.",
             "ar": "سكيزبيت ورشة ألعاب تجريبية افتراضية؛ أسماء الألعاب والأرقام والأشخاص أمثلة والصور تمثيلية.",
             "de": "Sekizbit ist eine fiktive Demo-Spielwerkstatt; Spielnamen, Zahlen und Personen sind Beispiele, Bilder sind repräsentativ.",
@@ -2788,7 +2788,7 @@
           "ru": "Выберите карточку канала"
         },
         "metin": {
-          "tr": "Kartları oklarla ya da kaydırarak çevirin; en üstteki kanal öne çıkar. Yayıncı, ses ya da test işleri için yazın. Sekizbit kurgusal bir demo oyun atölyesidir; oyun adları, rakamlar ve kişiler örnektir, görseller temsilîdir.",
+          "tr": "Kartları oklarla ya da kaydırarak çevirin; en üstteki kanal öne çıkar. Yayıncı, ses ya da test işleri için yazın.",
           "en": "Turn the cards with the arrows or by swiping; the top channel comes forward. Write to us about publishing, sound or testing work. Sekizbit is a fictional demo game workshop; game titles, figures and people are samples and images are representative.",
           "ar": "قلّب البطاقات بالأسهم أو بالسحب؛ تظهر القناة العليا في المقدمة. راسلنا بخصوص النشر أو الصوت أو الاختبار. سكيزبيت ورشة ألعاب تجريبية افتراضية؛ أسماء الألعاب والأرقام والأشخاص أمثلة والصور تمثيلية.",
           "de": "Blättern Sie die Karten mit den Pfeilen oder durch Wischen; der oberste Kanal rückt nach vorn. Schreiben Sie uns für Publisher-, Audio- oder Testaufgaben. Sekizbit ist eine fiktive Demo-Spielewerkstatt; Spielnamen, Zahlen und Personen sind Beispiele, die Bilder sind symbolisch.",
@@ -2858,7 +2858,7 @@
           "ru": "Выберите карточку канала"
         },
         "description": {
-          "tr": "Sekizbit kurgusal bir demo oyun atölyesidir; oyun adları, rakamlar ve kişiler örnektir, görseller temsilîdir.",
+          "tr": "",
           "en": "Sekizbit is a fictional demo game workshop; game titles, figures and people are samples and images are representative.",
           "ar": "سكيزبيت ورشة ألعاب تجريبية افتراضية؛ أسماء الألعاب والأرقام والأشخاص أمثلة والصور تمثيلية.",
           "de": "Sekizbit ist eine fiktive Demo-Spielwerkstatt; Spielnamen, Zahlen und Personen sind Beispiele, Bilder sind repräsentativ.",
@@ -2872,7 +2872,7 @@
           "ru": "Sekizbit"
         },
         "panelText": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -3020,10 +3020,10 @@
         "alt": "",
         "ikon": "sports_esports",
         "not": {
-          "tr": "Form yok; düğme iletişim sayfasını açar. (Demo)",
-          "en": "No form; the button opens the contact page. (Demo)",
+          "tr": "Form yok; düğme iletişim sayfasını açar.",
+          "en": "No form; the button opens the contact page.",
           "ar": "لا يوجد نموذج؛ يفتح الزر صفحة التواصل. (تجريبي)",
-          "de": "Kein Formular; die Schaltfläche öffnet die Kontaktseite. (Demo)",
+          "de": "Kein Formular; die Schaltfläche öffnet die Kontaktseite.",
           "ru": "Формы нет; кнопка открывает страницу контактов. (Демо)"
         },
         "number": "902320470808",
@@ -3181,7 +3181,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "İzmir’de piksel sanatlı bulmaca, keşif ve platform oyunları yapan kurgusal demo oyun atölyesi.",
+          "tr": "İzmir’de piksel sanatlı bulmaca, keşif ve platform oyunları yapan.",
           "en": "A fictional demo game workshop in Izmir making pixel-art puzzle, exploration and platform games.",
           "ar": "ورشة ألعاب تجريبية افتراضية في إزمير تصنع ألعاب ألغاز واستكشاف ومنصّات بفن البكسل.",
           "de": "Fiktives Demo-Spielestudio in İzmir für Pixel-Art-Rätsel-, Entdeckungs- und Plattformspiele.",
@@ -3205,7 +3205,7 @@
         },
         "cta_url": "iletisim",
         "rightsText": {
-          "tr": "Tüm hakları saklıdır · Görseller temsilîdir.",
+          "tr": "",
           "en": "All rights reserved · Images are representative.",
           "ar": "جميع الحقوق محفوظة · الصور تمثيلية.",
           "de": "Alle Rechte vorbehalten · Die Bilder sind symbolisch.",
@@ -3229,7 +3229,7 @@
         "nlShow": true,
         "nlGonderim": "mailto",
         "about": {
-          "tr": "İzmir’de piksel sanatlı bulmaca, keşif ve platform oyunları yapan kurgusal demo oyun atölyesi.",
+          "tr": "İzmir’de piksel sanatlı bulmaca, keşif ve platform oyunları yapan.",
           "en": "A fictional demo game workshop in Izmir making pixel-art puzzle, exploration and platform games.",
           "ar": "ورشة ألعاب تجريبية افتراضية في إزمير تصنع ألعاب ألغاز واستكشاف ومنصّات بفن البكسل.",
           "de": "Fiktives Demo-Spielestudio in İzmir für Pixel-Art-Rätsel-, Entdeckungs- und Plattformspiele.",
@@ -3286,7 +3286,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -3386,7 +3386,7 @@
           "ru": "Здесь игры обретают свой звук и свет"
         },
         "metin": {
-          "tr": "Bir kareye gelin, sütun açılsın; diğerleri söner. Her oyunun sesi, testi ve fragmanı bu odalarda hazırlanır. Görseller temsilîdir.",
+          "tr": "Bir kareye gelin, sütun açılsın; diğerleri söner. Her oyunun sesi, testi ve fragmanı bu odalarda hazırlanır.",
           "en": "Hover a frame to open its column while the others dim. Each game’s sound, testing and trailer are made in these rooms. Images are representative.",
           "ar": "مرّر المؤشر على صورة ليتّسع عمودها وتخفت البقية. يُصنع صوت كل لعبة واختبارها ومقطعها الدعائي في هذه الغرف. الصور تمثيلية.",
           "de": "Fahren Sie mit der Maus über ein Bild, um die Spalte zu öffnen; die anderen werden abgedunkelt. Der Sound, das Testing und der Trailer jedes Spiels werden in diesen Räumen erstellt. Die Bilder sind beispielhaft.",

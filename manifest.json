@@ -1,7 +1,7 @@
 {
   "name": "Sekizbit",
   "short_name": "Sekizbit",
-  "description": "Sekizbit Oyun Atölyesi: İzmir’de piksel sanatlı bulmaca, keşif ve platform oyunları geliştiren küçük bağımsız ekip; ses tasarımı ve oyun testi. Demo site; içerik kurgusaldır.",
+  "description": "Sekizbit Oyun Atölyesi: İzmir’de piksel sanatlı bulmaca, keşif ve platform oyunları geliştiren küçük bağımsız ekip; ses tasarımı ve oyun testi.; içerik kurgusaldır.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",
